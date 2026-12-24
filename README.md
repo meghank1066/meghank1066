@@ -8,4 +8,4 @@ A collection of my work, experiments and digital builds.
 https://www.meghankeightley.com
 
 
-![900 contributions and counting](https://streak-stats.demolab.com/?user=meghank1066&background=F7D6DD&border=B5222F&sideNums=B5222F&sideLabels=2B2A1E&dates=2B2A1E&hide_current_streak=true&hide_longest_streak=true&card_width=300)
+![Snake eating my contributions](https://raw.githubusercontent.com/meghank1066/meghank1066/output/snake.svg)
