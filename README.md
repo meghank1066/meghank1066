@@ -6,6 +6,3 @@ I’m an incoming Design Intern at IBM and a current Master’s student in Inter
 
 A collection of my work, experiments and digital builds.
 https://www.meghankeightley.com
-
-
-![Snake eating my contributions](https://raw.githubusercontent.com/meghank1066/meghank1066/output/snake.svg)
